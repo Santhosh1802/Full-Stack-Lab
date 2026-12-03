@@ -1,0 +1,21 @@
+{
+  "name": "full-stack-concepts",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Santhosh1802/Full-Stack-Lab#readme",
+  "bugs": {
+    "url": "https://github.com/Santhosh1802/Full-Stack-Lab/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Santhosh1802/Full-Stack-Lab.git"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
